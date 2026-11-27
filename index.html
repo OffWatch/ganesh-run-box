@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coach Ganesh — Chennai Running Club &amp; 1-on-1 Boxing</title>
+  <meta
+    name="description"
+    content="Chennai's morning running club and authentic 1-on-1 boxing coaching led by MMA coach Ganesh. Weekly coastal &amp; park roadwork meetups plus private pad work."
+  />
+  <meta name="theme-color" content="#0A0A0B" />
+
+  <!-- Open Graph / Social Preview (WhatsApp & Instagram link shares) -->
+  <meta property="og:title" content="Coach Ganesh — Chennai Run Club &amp; 1-on-1 Boxing" />
+  <meta
+    property="og:description"
+    content="Roadwork. Padwork. Discipline. Weekly Chennai running club meetups &amp; private 1-on-1 boxing coaching."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/hero.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Typography: Barlow Condensed (display), Plus Jakarta Sans (UI/body), JetBrains Mono (data/times) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ── HEADER / NAVIGATION ─────────────────────────────────────────────── -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Coach Ganesh Home">
+        <span class="brand-mark" id="brand-name">GANESH</span>
+        <span class="brand-slash" aria-hidden="true">//</span>
+        <span class="brand-sub" id="brand-sub">RUN &amp; BOX</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#disciplines">Disciplines</a>
+        <a href="#plans">Plans</a>
+        <a href="#schedule">Schedule &amp; Map</a>
+        <a href="#coach">Coach</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#join" class="btn btn-primary btn-sm">Join / Book</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open Menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+        <a href="#disciplines">01 / Disciplines</a>
+        <a href="#plans">02 / Training Plans</a>
+        <a href="#schedule">03 / Schedule &amp; Meetups</a>
+        <a href="#coach">04 / About Coach Ganesh</a>
+        <a href="#join" class="btn btn-primary btn-full">Register Interest / Book Trial</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ── HERO ──────────────────────────────────────────────────────────── -->
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/hero.jpg"
+          alt=""
+          class="hero-img"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-kicker reveal">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span class="mono" id="hero-coords">CHENNAI, TN • 13.0827° N, 80.2707° E</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          <span>ROADWORK.</span>
+          <span>PADWORK.</span>
+          <span class="accent-word">DISCIPLINE.</span>
+        </h1>
+
+        <p class="hero-subtitle reveal">
+          Chennai's morning running club and private 1-on-1 boxing coaching led by MMA coach
+          <strong>Ganesh</strong>. Build an aerobic engine along the coast. Sharpen authentic
+          striking craft in the gym.
+        </p>
+
+        <div class="hero-cta reveal">
+          <a href="#schedule" class="btn btn-primary btn-lg">
+            <span>See Weekly Meetups</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#join" class="btn btn-outline btn-lg" data-select-interest="Boxing 1-on-1">
+            Book 1-on-1 Boxing
+          </a>
+        </div>
+
+        <div class="hero-metrics reveal" aria-label="Key Highlights">
+          <div class="metric-item">
+            <span class="metric-value mono">05:30 AM</span>
+            <span class="metric-label">Coastal &amp; Park Run Club</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value mono">1-ON-1</span>
+            <span class="metric-label">Private Boxing &amp; Pad Work</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value mono">CHENNAI</span>
+            <span class="metric-label">Besant Nagar • Marina • Anna Nagar</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── DISCIPLINES ───────────────────────────────────────────────────── -->
+    <section class="section" id="disciplines">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono">01 // TWO DISCIPLINES</span>
+          <h2 class="section-title">BUILT FOR THE ENGINE AND THE RING.</h2>
+          <p class="section-desc">
+            Fighters have paired roadwork with boxing for a century because nothing else builds
+            cardio, composure, and grit faster. Join the morning crew, train 1-on-1, or run both.
+          </p>
+        </div>
+
+        <div class="disciplines-grid">
+          <!-- Card 1: Running Club -->
+          <article class="discipline-card reveal">
+            <div class="discipline-img-wrap">
+              <img
+                src="assets/run-club.jpg"
+                alt="Chennai morning running club running at sunrise along the coast"
+                loading="lazy"
+              />
+              <span class="discipline-tag mono">01 / RUN CLUB</span>
+            </div>
+            <div class="discipline-body">
+              <h3>CHENNAI RUNNING CLUB</h3>
+              <p>
+                Dawn roadwork before the city heats up. Structured tempo runs, speed intervals,
+                and weekend coastal miles across Besant Nagar, Marina Beach, and Anna Nagar.
+                Pace groups for first-timers and fast runners alike.
+              </p>
+              <ul class="bullet-list">
+                <li>Guided warm-ups, running mechanics &amp; cooldown mobility</li>
+                <li>Rotating Chennai routes pinned live on Google Maps</li>
+                <li>Zero ego — show up, hit your pace, stay consistent</li>
+              </ul>
+              <div class="discipline-actions">
+                <a href="#schedule" class="text-link" data-filter-jump="Run Club">
+                  View Run Club Meetups
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Boxing 1-on-1 -->
+          <article class="discipline-card reveal">
+            <div class="discipline-img-wrap">
+              <img
+                src="assets/boxing-1on1.jpg"
+                alt="1-on-1 boxing pad work training with Coach Ganesh"
+                loading="lazy"
+              />
+              <span class="discipline-tag mono">02 / BOXING 1-ON-1</span>
+            </div>
+            <div class="discipline-body">
+              <h3>PRIVATE 1-ON-1 BOXING</h3>
+              <p>
+                Real boxing coached by an active MMA coach—never watered-down cardio boxercise.
+                Learn proper stance, footwork, crisp combinations, head movement, and fight-grade
+                conditioning at your own pace.
+              </p>
+              <ul class="bullet-list">
+                <li>100% individual attention on technique, pads &amp; bag work</li>
+                <li>Complete beginners welcome — gloves &amp; wraps for trial</li>
+                <li>Flexible morning &amp; evening Chennai training slots</li>
+              </ul>
+              <div class="discipline-actions">
+                <a href="#schedule" class="text-link" data-filter-jump="Boxing 1-on-1">
+                  Check 1-on-1 Slots
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TRAINING PLANS (LIVE FROM GOOGLE SHEETS) ──────────────────────── -->
+    <section class="section section-alt" id="plans">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-index mono">02 // TRAINING PLANS</span>
+            <h2 class="section-title">CHOOSE YOUR TRACK.</h2>
+            <p class="section-desc">
+              Start with a morning crew run, lock in private boxing sessions, or combine both into
+              a structured weekly conditioning block.
+            </p>
+          </div>
+          <div class="sync-pill mono" id="plans-sync-status" hidden>
+            <span class="sync-dot"></span>
+            <span>LIVE SHEET</span>
+          </div>
+        </div>
+
+        <div class="plans-grid" id="plans-grid" aria-live="polite">
+          <!-- Populated dynamically by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── WEEKLY SCHEDULE & LIVE GOOGLE MAPS MEETUP FINDER ─────────────── -->
+    <section class="section" id="schedule">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-index mono">03 // SCHEDULE &amp; MEETUP MAP</span>
+            <h2 class="section-title">WHERE WE TRAIN THIS WEEK.</h2>
+            <p class="section-desc">
+              Tap any session to view the exact meetup pin on Google Maps and open turn-by-turn
+              directions straight on your phone.
+            </p>
+          </div>
+          <div class="sync-pill mono" id="schedule-sync-status" hidden>
+            <span class="sync-dot"></span>
+            <span>LIVE SCHEDULE</span>
+          </div>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter training schedule">
+          <button type="button" class="filter-btn active" data-filter="ALL" role="tab" aria-selected="true">
+            All Sessions <span class="filter-count mono" data-count="ALL">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="Run Club" role="tab" aria-selected="false">
+            Run Club <span class="filter-count mono" data-count="Run Club">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="Boxing 1-on-1" role="tab" aria-selected="false">
+            Boxing 1-on-1 <span class="filter-count mono" data-count="Boxing 1-on-1">0</span>
+          </button>
+        </div>
+
+        <!-- Split Schedule List + Sticky Google Maps Panel -->
+        <div class="schedule-layout">
+          <div class="schedule-list" id="schedule-list" aria-live="polite">
+            <!-- Populated dynamically by js/app.js -->
+          </div>
+
+          <aside class="map-panel" id="map-panel" aria-label="Selected Meetup Location Map">
+            <div class="map-panel-header">
+              <div class="map-meta-top">
+                <span class="badge badge-accent mono" id="map-category">RUN CLUB</span>
+                <span class="mono map-time" id="map-time">TUESDAY • 05:45 AM</span>
+              </div>
+              <h3 class="map-title" id="map-title">Select a session</h3>
+              <p class="map-spot">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span id="map-spot-text">Chennai Meetup Point</span>
+              </p>
+              <p class="map-notes" id="map-notes"></p>
+            </div>
+
+            <div class="map-frame-wrap">
+              <iframe
+                id="google-map-iframe"
+                title="Google Map of Training Meetup Spot"
+                src="about:blank"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+
+            <div class="map-panel-footer">
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full"
+                id="map-directions-link"
+              >
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                <span>Open in Google Maps</span>
+              </a>
+              <button type="button" class="btn btn-ghost btn-icon-label" id="copy-spot-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                <span>Copy Meetup Spot</span>
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── COACH GANESH ──────────────────────────────────────────────────── -->
+    <section class="section section-alt" id="coach">
+      <div class="container coach-grid">
+        <div class="coach-story reveal">
+          <span class="section-index mono">04 // THE COACH</span>
+          <h2 class="section-title">MMA PEDIGREE. ZERO GIMMICKS.</h2>
+          <p class="lead-copy">
+            I'm <strong>Ganesh</strong>—an MMA coach based in Chennai. Most fitness programs either
+            burn you out with random circuits or teach sloppy striking with zero conditioning behind
+            it. This club fixes both.
+          </p>
+          <p class="body-copy">
+            Whether you're lacing up for your first 5K at Besant Nagar or stepping onto the pads
+            for sharp 1-on-1 boxing work, the standard is identical: proper mechanics, structured
+            progression, and showing up consistently.
+          </p>
+
+          <div class="pillars-list">
+            <div class="pillar">
+              <span class="mono pillar-num">01</span>
+              <div>
+                <h4>Real Combat Mechanics</h4>
+                <p>Balance, guard, footwork, and clean punch mechanics taught the way fighters actually train.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="mono pillar-num">02</span>
+              <div>
+                <h4>Structured Roadwork</h4>
+                <p>No aimless jogging. Purposeful coastal miles, pacing discipline, and interval work built for Chennai heat.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="mono pillar-num">03</span>
+              <div>
+                <h4>Beginner-Proof Environment</h4>
+                <p>Strict coaching, zero ego. Complete beginners train side-by-side with experienced athletes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="coach-card reveal">
+          <div class="coach-card-top">
+            <span class="mono coach-card-label">COACHING STANDARDS // CHENNAI</span>
+            <span class="live-dot" aria-hidden="true"></span>
+          </div>
+
+          <blockquote class="coach-quote">
+            “Roadwork builds the engine. Boxing sharpens the mind. Show up at 5:30 AM, do the work
+            cleanly, and everything else in your day gets easier.”
+          </blockquote>
+          <p class="coach-sig mono">— COACH GANESH</p>
+
+          <div class="standards-grid">
+            <div class="standard-cell">
+              <span class="mono standard-key">BACKGROUND</span>
+              <span class="standard-val">MMA &amp; Striking Coach</span>
+            </div>
+            <div class="standard-cell">
+              <span class="mono standard-key">BASE</span>
+              <span class="standard-val">Chennai, Tamil Nadu</span>
+            </div>
+            <div class="standard-cell">
+              <span class="mono standard-key">RUN FORMAT</span>
+              <span class="standard-val">Group Crew (5K / 8K / 10K)</span>
+            </div>
+            <div class="standard-cell">
+              <span class="mono standard-key">BOXING FORMAT</span>
+              <span class="standard-val">Private 1-on-1 Coaching</span>
+            </div>
+          </div>
+
+          <a href="#join" class="btn btn-outline btn-full">Train With Ganesh →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── REGISTER INTEREST / CONTACT FORM ─────────────────────────────── -->
+    <section class="section" id="join">
+      <div class="container join-grid">
+        <div class="join-info reveal">
+          <span class="section-index mono">05 // JOIN THE LIST</span>
+          <h2 class="section-title">READY TO SHOW UP?</h2>
+          <p class="section-desc">
+            Leave your details to join the next Chennai Run Club meetup or request a 1-on-1 boxing
+            trial slot. Coach Ganesh receives your details immediately and replies on WhatsApp or
+            email.
+          </p>
+
+          <div class="contact-cards">
+            <a href="#" id="contact-whatsapp" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <div>
+                <span class="mono contact-label">WHATSAPP DIRECT</span>
+                <strong id="contact-phone-display">+91 98400 00000</strong>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="#" id="contact-instagram" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </div>
+              <div>
+                <span class="mono contact-label">INSTAGRAM</span>
+                <strong id="contact-ig-display">@coachganesh.chennai</strong>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="#" id="contact-email" class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <span class="mono contact-label">EMAIL</span>
+                <strong id="contact-email-display">coach.ganesh@example.com</strong>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Lead Capture Form Card -->
+        <div class="form-card reveal">
+          <form id="lead-form" novalidate>
+            <div class="form-header">
+              <span class="mono form-kicker">INTEREST &amp; TRIAL REGISTRATION</span>
+              <h3>Get on the Roster</h3>
+            </div>
+
+            <!-- Honeypot spam trap (invisible to humans) -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="website">Website</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="lead-name">Full Name <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="lead-name"
+                  name="name"
+                  placeholder="e.g. Karthik Sundaram"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="lead-phone">Phone / WhatsApp <span class="req">*</span></label>
+                <input
+                  type="tel"
+                  id="lead-phone"
+                  name="phone"
+                  placeholder="+91 98400 12345"
+                  autocomplete="tel"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="lead-email">Email <span class="opt">(optional)</span></label>
+              <input
+                type="email"
+                id="lead-email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="lead-interest">Interested In <span class="req">*</span></label>
+                <select id="lead-interest" name="interest" required>
+                  <option value="Running Club">Running Club</option>
+                  <option value="Boxing 1-on-1">Boxing 1-on-1</option>
+                  <option value="Both — Run Club + Boxing 1-on-1">Both — Run Club + Boxing 1-on-1</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="lead-experience">Experience Level</label>
+                <select id="lead-experience" name="experience">
+                  <option value="Complete Beginner">Complete Beginner</option>
+                  <option value="Recreational / Active">Recreational / Active</option>
+                  <option value="Intermediate Athlete">Intermediate Athlete</option>
+                  <option value="Competitive / Fight Prep">Competitive / Fight Prep</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="lead-notes">Preferred Chennai Area, Timing, or Goals</label>
+              <textarea
+                id="lead-notes"
+                name="notes"
+                rows="3"
+                placeholder="e.g. Live near Besant Nagar, looking for Saturday morning 5K + evening 1-on-1 boxing..."
+              ></textarea>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-full" id="submit-btn">
+              <span class="btn-label">Register Interest</span>
+              <span class="btn-spinner" aria-hidden="true" hidden></span>
+            </button>
+
+            <p class="form-footnote mono">
+              NO SPAM. DIRECT TO COACH GANESH'S ROSTER.
+            </p>
+          </form>
+
+          <!-- Success State -->
+          <div class="form-success" id="form-success" hidden aria-live="polite">
+            <div class="success-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span class="mono form-kicker">ROSTER CONFIRMED</span>
+            <h3 id="success-heading">You're on the list.</h3>
+            <p id="success-message">
+              Coach Ganesh has your details and will reach out with the next meetup location or
+              1-on-1 trial slot.
+            </p>
+            <p class="demo-notice mono" id="demo-notice" hidden>
+              PREVIEW MODE: Saved locally in your browser. Connect Google Apps Script in js/config.js to sync to Google Sheets + Email.
+            </p>
+            <div class="success-actions">
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full"
+                id="success-whatsapp-btn"
+              >
+                Message Coach Ganesh on WhatsApp →
+              </a>
+              <button type="button" class="btn btn-ghost btn-full" id="reset-form-btn">
+                Register Another Person
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── FOOTER ──────────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">GANESH</span>
+        <span class="brand-slash" aria-hidden="true">//</span>
+        <span class="brand-sub">RUN &amp; BOX — CHENNAI</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="#disciplines">Disciplines</a>
+        <a href="#plans">Plans</a>
+        <a href="#schedule">Schedule &amp; Map</a>
+        <a href="#join">Join</a>
+      </nav>
+
+      <p class="footer-copy mono">
+        &copy; <span id="footer-year">2026</span> COACH GANESH. CHENNAI, INDIA.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating Quick WhatsApp Button -->
+  <a
+    href="#"
+    id="floating-whatsapp"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa"
+    aria-label="Chat with Coach Ganesh on WhatsApp"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
