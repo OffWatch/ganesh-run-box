@@ -21,11 +21,11 @@ window.SITE_CONFIG = {
 
   contact: {
     // International format without '+' or spaces (e.g. 919840012345 for India)
-    whatsappNumber: "919840000000",
-    phoneDisplay: "+91 98400 00000",
-    email: "coach.ganesh@example.com",
-    instagramHandle: "@coachganesh.chennai",
-    instagramUrl: "https://instagram.com/",
+    whatsappNumber: "918248838627",
+    phoneDisplay: "+91 82488 38627",
+    email: "fiteeclub.info@gmail.com",
+    instagramHandle: "@fitee_club",
+    instagramUrl: "https://instagram.com/fitee_club",
     locationLabel: "Besant Nagar • Marina • Anna Nagar, Chennai",
   },
 
@@ -37,7 +37,7 @@ window.SITE_CONFIG = {
    * Leave empty ("") while previewing/customizing — the site will use the
    * sample Chennai schedule & plans below automatically.
    */
-  appsScriptUrl: "",
+  appsScriptUrl: "https://script.google.com/macros/s/AKfycbxVRjG0jjv49UHasNoEYwgtC9IVsp76_hn7k9xXa7eYuiTQCpV7qQNkYwwQg003hgzw/exec",
 
   /**
    * FALLBACK / DEFAULT TRAINING PLANS

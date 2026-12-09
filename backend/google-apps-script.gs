@@ -17,7 +17,7 @@
  */
 
 // ── SETTINGS ────────────────────────────────────────────────────────────────
-const COACH_EMAIL = "coach.ganesh@example.com"; // <-- Replace with Ganesh's Gmail
+const COACH_EMAIL = "fiteeclub.info@gmail.com"; // <-- Replace with Ganesh's Gmail
 const BRAND_NAME = "Coach Ganesh — Run & Box (Chennai)";
 const TIMEZONE = "Asia/Kolkata";
 
